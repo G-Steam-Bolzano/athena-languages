@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+# Pacchetti e artefatti generati (non versionati)
+athena-languages.skill
+athena-languages.zip
+dist/
+# File temporanei
+*.tmp
+*.log
+# Configurazione locale dell'editor/agent
+.kiro/
